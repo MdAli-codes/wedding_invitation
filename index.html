@@ -1,112 +1,208 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-
-  <title>Cocos Creator | MatchManBrainHole</title>
-
-  <!--http://www.html5rocks.com/en/mobile/mobifying/-->
-  <meta name="viewport"
-    content="width=device-width,user-scalable=no,initial-scale=1, minimum-scale=1,maximum-scale=1" />
-
-  <!--https://developer.apple.com/library/safari/documentation/AppleApplications/Reference/SafariHTMLRef/Articles/MetaTags.html-->
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="format-detection" content="telephone=no">
-
-  <!-- force webkit on 360 -->
-  <meta name="renderer" content="webkit" />
-  <meta name="force-rendering" content="webkit" />
-  <!-- force edge on IE -->
-  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
-  <meta name="msapplication-tap-highlight" content="no">
-
-  <!-- force full screen on some browser -->
-  <meta name="full-screen" content="yes" />
-  <meta name="x5-fullscreen" content="true" />
-  <meta name="360-fullscreen" content="true" />
-
-  <!-- force screen orientation on some browser -->
-  <meta name="screen-orientation" content="" />
-  <meta name="x5-orientation" content="">
-
-  <!--fix fireball/issues/3568 -->
-  <!--<meta name="browsermode" content="application">-->
-  <meta name="x5-page-mode" content="app">
-
-  <!--<link rel="apple-touch-icon" href=".png" />-->
-  <!--<link rel="apple-touch-icon-precomposed" href=".png" />-->
-
-  <link rel="stylesheet" type="text/css" href="style-mobile.6e9cd.css" />
-  <link rel="icon" href="favicon.8de18.ico" />
+<meta charset="utf-8">
+<title>Noori weds Allaudin | Nikah Invitation</title>
+<meta name="claude:search" content="A bride's side Nikah invitation for Noori Parween and Md Allaudin. Guests see the family's invitation, a countdown, the wedding functions and an RSVP form for WhatsApp. It has maroon, ivory and gold Mughal arch styling and an optional soft melody.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;color-scheme:light;--bg:#FAF7F2;--card:#fffdf9;--ink:#2C2C2C;--head:#5C162E;--gold:#C5A059;--band:#5C162E;--on:#FAF7F2;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1d1015;--card:#29171e;--ink:#efe6da;--head:#e2c483;--band:#4a1125}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1d1015;--card:#29171e;--ink:#efe6da;--head:#e2c483;--band:#4a1125}
+*,*:before,*:after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Plus Jakarta Sans',system-ui,sans-serif;text-align:center;overflow-wrap:anywhere}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;color:var(--head);line-height:1.15;margin:0 0 .6rem}
+h2{font-size:2.1rem}h3{font-size:1.6rem}
+.ar{font-family:'Amiri',serif;direction:rtl;line-height:2.1;margin:0}
+section{max-width:36rem;margin:auto;padding:2.8rem 1.25rem}
+.arch{border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:5px;border-radius:50% 50% 14px 14px/9rem 9rem 14px 14px;background:var(--card);padding:3.5rem 1.25rem 2rem}
+h1{font-size:clamp(2.6rem,12vw,3.8rem);font-weight:700;margin:.3rem 0}
+.weds{font:italic 1.5rem 'Cormorant Garamond',serif;color:var(--gold)}
+.rule{color:var(--gold);letter-spacing:.6em;margin:1rem 0}
+#count{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;margin-top:1.2rem}
+#count div{border:1px solid var(--gold);border-radius:999px 999px 8px 8px;padding:1rem 0 .5rem;font-size:.75rem}
+#count b{display:block;font:700 1.9rem 'Cormorant Garamond',serif;color:var(--head)}
+.band{background:var(--band) repeating-conic-gradient(from 45deg,rgba(197,160,89,.09) 0 25%,transparent 0 50%) 0 0/34px 34px;color:var(--on)}
+.band h2,.band h3{color:#e2c483}
+.event{margin:0 0 1.8rem;padding-top:2.8rem}
+.btn{display:inline-block;margin:.35rem;padding:.7rem 1.3rem;border:1px solid var(--gold);border-radius:99px;background:#5C162E;color:#FAF7F2;font:600 .9rem 'Plus Jakarta Sans',sans-serif;text-decoration:none;cursor:pointer}
+form{text-align:left}
+label,legend{display:block;font-weight:600;font-size:.9rem;margin:1rem 0 .3rem}
+input:not([type=radio]):not([type=checkbox]),select,textarea{width:100%;padding:.75rem;border:1px solid var(--gold);border-radius:8px;background:var(--card);color:var(--ink);font:16px 'Plus Jakarta Sans',sans-serif}
+fieldset{border:0;padding:0;margin:0}
+.opt{display:inline-block;margin-right:1rem;font-weight:400}
+input{accent-color:#8a2447}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#music{position:fixed;right:12px;bottom:12px;margin-bottom:env(safe-area-inset-bottom,0px);z-index:5}
+.fade{transition:opacity .9s,transform .9s}.hide{opacity:0;transform:translateY(16px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade{transition:none}}
+.petal{position:fixed;top:-20px;width:10px;height:14px;border-radius:80% 0 80% 0;background:#C5A059;pointer-events:none;z-index:4;animation:fall linear infinite}
+.petal:nth-of-type(odd){background:#a8365a}
+@keyframes fall{to{transform:translate(40px,110vh) rotate(420deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+@keyframes glow{50%{text-shadow:0 0 18px #C5A059}}
+.arch:first-child>*{animation:rise 1s both}
+.arch:first-child>:nth-child(n+4){animation-delay:.4s}
+.arch:first-child>:nth-child(n+6){animation-delay:.8s}
+.arch:first-child>.ar{animation:rise 1.2s both,glow 4s 1.2s infinite}
+.rule{animation:glow 3s infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.petal{display:none}}
+#cover{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;padding:1.5rem;background:#4a1125;color:#FAF7F2;transition:opacity .8s,visibility .8s}
+#cover>div{border:1px solid #C5A059;outline:1px solid #C5A059;outline-offset:6px;border-radius:999px 999px 14px 14px;padding:5rem 1.5rem 2.5rem;width:min(22rem,100%)}
+#cover h2,#cover .ar{color:#e2c483}
+.open #cover{opacity:0;visibility:hidden}
+body:not(.open){overflow:hidden}
+body:not(.open) .arch:first-child>*{animation-play-state:paused!important}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;background:#4a1125;border-top:1px solid #C5A059;padding-bottom:env(safe-area-inset-bottom,0px)}
+nav button{flex:1;background:none;border:0;color:#FAF7F2;padding:.9rem 0;font:600 .85rem 'Plus Jakarta Sans',sans-serif;cursor:pointer}
+#music{bottom:64px!important}
+body{padding-bottom:3.5rem}
+</style>
 </head>
-
 <body>
-  <canvas id="GameCanvas" oncontextmenu="event.preventDefault()" tabindex="0"></canvas>
-  <div id="splash">
-    <div class="progress-bar stripes">
-      <span style="width: 0%"></span>
-    </div>
-  </div>
+<section>
+ <div class="arch">
+  <p class="ar" style="font-size:1.9rem;color:var(--head)" lang="ar">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+  <p><small>In the name of Allah, the Most Gracious, the Most Merciful</small></p>
+  <div class="rule">✦✦✦</div>
+  <p><strong class="serif" style="font-size:1.3rem">Mr. Md Masud Ansari &amp; Mrs. Tabbasum Bano</strong><br>(along with grandmother Mariyam Khatoon)<br>cordially request the pleasure of your company and blessings at the auspicious occasion of the Nikah ceremony of their beloved daughter</p>
+  <h1>Noori Parween</h1>
+  <div class="weds">weds</div>
+  <h1>Md Allaudin</h1>
+  <p>S/o Mr. Md Shamshul Ansari &amp; Mrs. Makima Khatoon</p>
+  <p class="serif" style="font-size:1.4rem">Monday, 24 May 2027<br><span data-city></span></p>
+  <div id="count" aria-label="Time left until the Nikah"></div>
+ </div>
+</section>
 
-  <script src="minigame.js"></script>
-  <script src="src/settings.0ab94.js" charset="utf-8"></script>
+<div class="band"><section class="fade">
+ <p class="ar" lang="ar" style="font-size:1.5rem">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ</p>
+ <p class="serif" style="color:inherit;font-size:1.3rem">“And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy.”</p>
+ <small>Surah Ar-Rum (30:21)</small>
+</section></div>
 
-  <script src="main.40c4a.js" charset="utf-8"></script>
+<section id="events"><h2>Wedding functions</h2><div id="list" style="margin-top:2rem"></div></section>
 
-  <script type="text/javascript">
-    (function () {
-      // open web debugger console
-      if (typeof VConsole !== 'undefined') {
-        window.vConsole = new VConsole();
-      }
+<section class="fade">
+ <h2>RSVP and duas</h2>
+ <form id="rsvp">
+  <label for="n">Your full name</label><input id="n" required autocomplete="name">
+  <label for="p">WhatsApp / phone number</label><input id="p" type="tel" required pattern="[0-9+ \-]{10,16}" title="Enter at least 10 digits" autocomplete="tel">
+  <fieldset><legend>Will you attend?</legend>
+   <label class="opt"><input type="radio" name="s" value="Joyfully Accepts" required> Joyfully Accepts</label>
+   <label class="opt"><input type="radio" name="s" value="Regretfully Declines"> Regretfully Declines</label></fieldset>
+  <label for="g">Number of guests</label><select id="g"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6 or more</option></select>
+  <fieldset><legend>Events attending</legend>
+   <label class="opt"><input type="checkbox" name="e" value="Mehndi"> Mehndi</label>
+   <label class="opt"><input type="checkbox" name="e" value="Nikah & Dinner"> Nikah &amp; Dinner</label></fieldset>
+  <label for="d">Send your duas and blessings for the bride</label><textarea id="d" rows="3" maxlength="600"></textarea>
+  <p style="text-align:center"><button class="btn">Prepare my RSVP</button></p>
+  <p id="out" style="text-align:center" aria-live="polite"></p>
+ </form>
+</section>
 
-      var debug = window._CCSettings.debug;
-      var splash = document.getElementById('splash');
-      splash.style.display = 'block';
+<div class="band"><section class="fade">
+ <h2>Awaiting to welcome you</h2>
+ <h3>Uncles</h3><p>Md Sahid Ansari<br>Md Samsuddin Ansari<br>Md Shamim Ansari</p>
+ <h3>Brothers</h3><p>Ahmed Ansari, Md Ali, Samir, Zubair, Warish, Wasim, Saad, Riyan</p>
+ <div class="rule">✦✦✦</div>
+ <h3>With best compliments from</h3><p>Our extended family and friends</p>
+</section></div>
 
-      function loadScript(moduleName, cb) {
-        function scriptLoaded() {
-          document.body.removeChild(domScript);
-          domScript.removeEventListener('load', scriptLoaded, false);
-          cb && cb();
-        };
-        var domScript = document.createElement('script');
-        domScript.async = true;
-        domScript.src = moduleName;
-        domScript.addEventListener('load', scriptLoaded, false);
-        document.body.appendChild(domScript);
-      }
+<section class="fade">
+ <h2>Stay and travel</h2>
+ <p id="stay"></p>
+ <p class="ar" lang="ar" style="font-size:1.6rem;color:var(--head)">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+ <p class="serif" style="font-size:1.25rem">Barakallahu lakuma wa baraka ‘alaykuma wa jama‘a baynakuma fi khayr.</p>
+ <div id="contact"></div>
+ <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Nikah%3A%20Noori%20Parween%20%26%20Md%20Allaudin&dates=20270524T163000Z/20270524T190000Z&details=Nikah%20followed%20by%20dinner&location=Khaskari%2C%20Suriya%2C%20Giridih%2C%20Jharkhand">Add to Calendar</a>
+ <p style="height:3rem"></p>
+</section>
+<button id="music" class="btn" aria-pressed="false">♪ Play melody</button>
 
-      loadScript(debug ? 'cocos2d-js.js' : 'cocos2d-js-min.31478.js', function () {
-        if (CC_PHYSICS_BUILTIN || CC_PHYSICS_CANNON) {
-          loadScript(debug ? 'physics.js' : 'physics-min.30c61.js', function () {
-            minigame.initializeAsync()
-              .then(function () {
-                minigame.getEntryPointAsync().then(function (entry) {
-                  console.info("Entry Point:", entry)
-                  const contextType = minigame.context.getType();
-                  console.info("Context Type：", contextType)
-                  window.boot();
-                })
-              })
-
-          });
-        } else {
-          minigame.initializeAsync()
-            .then(function () {
-              minigame.getEntryPointAsync().then(function (entry) {
-                console.info("Entry Point:", entry)
-                const contextType = minigame.context.getType();
-                console.info("Context Type：", contextType)
-                window.boot();
-              })
-            })
-        }
-      });
-    })();
-  </script>
+<script>
+// ====== FILL IN YOUR DETAILS HERE ======
+const CONFIG = {
+  city: "Khaskari, Giridih, Jharkhand",                         // e.g. "Patna, Bihar"
+  venues: Array(3).fill("A.T/P.O - Khaskari, P.S - Suriya, Dist. - Giridih, State - Jharkhand"),             // Mehndi, Nikah, Rukhsati: full venue name and area
+  hostPhone: "918210180634",                    // with country code, digits only: "91XXXXXXXXXX"
+  hostName: "the bride’s family",
+  stay: "Accommodation and travel details for outstation guests will be shared soon. Please include your travel plans when you RSVP."
+};
+// =======================================
+const $ = s => document.querySelector(s);
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
+const link = (text, href) => { const a = el('a', text, 'btn'); a.href = href; a.target = '_blank'; a.rel = 'noopener'; return a; };
+$('[data-city]').textContent = CONFIG.city || 'City to be announced';
+$('#stay').textContent = CONFIG.stay;
+[['Mehndi & Haldi','Sunday, 23 May 2027','4:00 PM'],
+ ['Istiqbal-e-Baraat & Nikah','Monday, 24 May 2027','10:00 PM, Nikah followed by dinner'],
+ ['Rukhsati','Tuesday, 25 May 2027','7:00 AM']].forEach(([name,date,time],i) => {
+  const v = CONFIG.venues[i], card = el('div','', 'arch event fade');
+  card.append(el('h3',name), el('p',date), el('p',time));
+  if (v) card.append(link('View on Google Maps', 'https://maps.app.goo.gl/RCdnzPwCNBEuUn1y8'));
+  $('#list').append(card);
+});
+if (CONFIG.hostPhone) $('#contact').append(link('Call ' + CONFIG.hostName, 'tel:+' + CONFIG.hostPhone), link('WhatsApp ' + CONFIG.hostName, 'https://wa.me/' + CONFIG.hostPhone));
+else $('#contact').append(el('p','Family contact numbers will be added soon.'));
+function tick(){
+  let s = Math.max(0, Math.floor((new Date('2027-05-24T22:00:00+05:30') - Date.now()) / 1000));
+  const parts = [[Math.floor(s/86400),'Days'],[Math.floor(s/3600)%24,'Hours'],[Math.floor(s/60)%60,'Minutes'],[s%60,'Seconds']];
+  $('#count').replaceChildren(...parts.map(([n,l]) => { const d = el('div'); d.append(el('b',String(n)), l); return d; }));
+}
+tick(); setInterval(tick, 1000);
+$('#rsvp').addEventListener('submit', ev => {
+  ev.preventDefault();
+  const f = ev.target, yes = f.s.value === 'Joyfully Accepts';
+  const events = [...f.querySelectorAll('[name=e]:checked')].map(c => c.value).join(', ') || 'Not specified';
+  const msg = ['RSVP: Noori weds Allaudin', 'Name: ' + $('#n').value, 'Phone: ' + $('#p').value, f.s.value,
+    ...(yes ? ['Guests: ' + $('#g').value, 'Events: ' + events] : []), 'Duas: ' + $('#d').value].join('\n');
+  $('#out').replaceChildren('One more step: tap below and press send in WhatsApp.', el('br'),
+    link('Send RSVP on WhatsApp', 'https://wa.me/' + CONFIG.hostPhone + '?text=' + encodeURIComponent(msg)));
+});
+for (let i = 0; i < 14; i++) {
+  const p = el('i', '', 'petal');
+  p.style.left = Math.random() * 95 + 'vw';
+  p.style.animationDuration = 8 + Math.random() * 8 + 's';
+  p.style.animationDelay = -Math.random() * 16 + 's';
+  p.style.opacity = .6;
+  document.body.append(p);
+}
+const cover = el('div'), box = el('div'), open = el('button', 'Tap to open', 'btn');
+cover.id = 'cover';
+box.append(el('p', 'بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ', 'ar'), el('div', '✦✦✦', 'rule'), el('h2', 'Wedding Invitation'), open);
+cover.append(box); document.body.append(cover);
+open.addEventListener('click', () => document.body.classList.add('open'));
+const nav = el('nav');
+[['Home','section'],['Events','#events'],['RSVP','#rsvp'],['Venue','#contact']].forEach(([t,q]) => {
+  const b = el('button', t); b.addEventListener('click', () => $(q).scrollIntoView()); nav.append(b);
+});
+document.body.append(nav);
+const share = 'With the blessings of Allah, you are invited to the wedding of Noori Parween and Md Allaudin. https://claude.ai/artifact/FDR6TyQGmh3smU5pBSE24o';
+$('#contact').append(link('Get Directions', 'https://maps.app.goo.gl/RCdnzPwCNBEuUn1y8'), link('Share Invitation', 'https://wa.me/?text=' + encodeURIComponent(share)));
+// Soft synthesized melody, off until the guest taps
+let ctx, timer, step = 0;
+const notes = [293.7,349.2,392,440,392,349.2,329.6,293.7,440,523.3,440,392];
+function tone(f, len, vol){
+  const o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime;
+  o.frequency.value = f;
+  g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + .3); g.gain.linearRampToValueAtTime(0, t + len);
+  o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + len);
+}
+function play(){ tone(notes[step % notes.length], 1.6, .07); if (step % 4 === 0) tone(146.8, 4, .05); step++; }
+$('#music').addEventListener('click', e => {
+  const b = e.currentTarget;
+  if (timer) { clearInterval(timer); timer = null; ctx.suspend(); }
+  else { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); ctx.resume(); play(); timer = setInterval(play, 900); }
+  b.textContent = timer ? '♪ Pause melody' : '♪ Play melody';
+  b.setAttribute('aria-pressed', !!timer);
+});
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.remove('hide'); io.unobserve(x.target); } }), {threshold:.05});
+  document.querySelectorAll('.fade').forEach(n => { n.classList.add('hide'); io.observe(n); });
+}
+</script>
 </body>
-
 </html>
